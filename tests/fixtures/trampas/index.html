@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Una web correcta llena de cosas que PARECEN fallos y no lo son. Ninguna debe salir. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuaderno de campo: setas y senderos de la sierra norte</title>
+<meta name="description" content="Apuntes de botánica, setas y senderos de la sierra norte de Sevilla para gente curiosa.">
+<meta property="og:title" content="Cuaderno de campo">
+<meta property="og:description" content="Setas y senderos de la sierra norte.">
+<meta property="og:image" content="/foto.svg">
+<style>
+body{margin:0;font:16px/1.55 Georgia,serif;color:#222;background:#fff}
+main{padding:20px;max-width:60ch;overflow:hidden}
+.saltar{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.menu{display:flex;justify-content:space-between;padding:20px}
+.abrir{width:44px;height:44px;cursor:pointer;background:#eee;font-size:26px;text-align:center}
+/* se sale, pero está recortado: la página no se mueve de lado */
+html{overflow-x:clip}.cinta{width:140vw;margin-left:-20vw;background:#def;padding:10px}
+/* puntos pequeños con sitio de sobra alrededor */
+.puntos{display:flex;gap:40px;padding:30px}.puntos a{display:block;width:12px;height:12px;border-radius:50%;background:#345}
+/* una foto girada y ampliada por una animación no está deformada ni borrosa */
+.gira{width:160px;height:120px;transform:rotate(8deg) scale(1.6);margin:80px}
+/* aparece al llegar: a medias tiene poco contraste */
+.entra{animation:entra 90s both}@keyframes entra{from{opacity:.25}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.entra{animation:none}}
+h1{font-size:30px}h2{font-size:24px}h3{font-size:21px}.a{font-size:17px}.b{font-size:15px}.c{font-size:14px}.d{font-size:13px}
+.r{color:#8a1c1c}.v{color:#1c5a2a}.z{color:#1c3a8a}.m{color:#5a2a6a}.n{color:#7a4300}.g{color:#444}
+/* sin borde al elegirlo con el teclado, pero cambia de fondo: se nota */
+.nota{outline:0;padding:12px 16px;display:inline-block;color:#1c3a8a}.nota:focus{background:#1c3a8a;color:#fff}
+/* un menú cerrado de verdad: el teclado no entra */
+.cerrado{position:fixed;inset:0;visibility:hidden;background:#fff}
+/* gira sin parar, pero es diminuto; lo grande se para si lo pides */
+.rueda{width:20px;height:20px;animation:vuelta 1s linear infinite}@keyframes vuelta{to{rotate:1turn}}
+.franja{width:300px;height:60px;background:#eef;animation:mece 3s infinite alternate}@keyframes mece{to{translate:6px}}
+@media (prefers-reduced-motion:reduce){.franja{animation:none}}
+/* un aviso de cookies pequeño, abajo y con los dos botones */
+.cookies{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #999;padding:12px;font-size:15px}.cookies button{min-height:44px;font:inherit;color:#111;background:#ddd;border:1px solid #333}
+.baja{height:6000px}
+a:hover{color:#8a1c1c}.abrir:hover{background:#ddd}.casa{font-weight:bold;color:#222;padding:12px 0}
+/* el carrusel sobresale a propósito: sus textos no están pegados al borde */
+.carrusel{display:flex;gap:16px;overflow:hidden;margin:0 -20px}.carrusel p{flex:0 0 260px;margin-left:-30px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ana","telephone":"+34 600 000 000"}</script>
+</head>
+<body>
+<a class="saltar" href="#todo">Saltar al contenido</a>
+<div class="menu"><a class="casa" href="./">Cuaderno</a><div class="abrir" onclick="1" role="button" tabindex="0" aria-label="Abrir">≡</div></div>
+<main id="todo">
+<h1>Cuaderno de campo</h1>
+<h2 class="r">Setas de otoño</h2>
+<p class="a">Expediente 612345678 del herbario. La sierra norte guarda encinares, alcornocales y riberas donde cada otoño aparecen níscalos, boletos y tanas. Aquí anoto dónde los veo, con qué árboles crecen y qué tiempo hizo la semana de antes, para poder volver al año siguiente con alguna idea de lo que va a salir.</p>
+<div class="cinta">Níscalos · Boletos · Tanas</div>
+<p class="entra">Este párrafo aparece poco a poco cuando llegas a él, y mientras tanto se ve claro.</p>
+<div class="carrusel"><p>Níscalo, bajo los pinos, de octubre a diciembre.</p><p>Boleto, en los claros del encinar, tras las primeras lluvias.</p><p>Tana, entre alcornoques viejos, a finales de septiembre.</p></div>
+<h2 class="v">Senderos</h2>
+<p class="b">El camino de las laderas sale del pueblo, baja al río y vuelve por la dehesa. Son nueve kilómetros sin apenas cuestas. En primavera hay orquídeas en los taludes; en verano conviene ir temprano, porque la sombra se acaba en el segundo kilómetro y no hay fuentes hasta la vuelta.</p>
+<p class="c">Última visita desde 203.0.113.50, con el equipo 192.168.10.25.</p>
+<h3 class="z">Material</h3>
+<p class="c m">Una lupa de diez aumentos, una libreta y un lápiz blando. <span class="d n">El resto sobra.</span> <span class="g">De verdad.</span></p>
+<p>La ribera del Huéznar merece un día entero: hay alisos, fresnos y almeces, y en las pozas tranquilas crecen helechos que no se ven en ninguna otra parte de la provincia. Llevo cinco años dibujándolos y todavía me sorprende alguno.</p>
+<img class="gira" src="foto.svg" alt="Dibujo de una seta">
+<img data-src="mas-tarde.jpg" alt="" width="10" height="10">
+<span id="rotulo">Ficha del boleto</span> <a href="/ficha.html" aria-labelledby="rotulo"><svg width="30" height="30" aria-hidden="true"><circle cx="15" cy="15" r="14"/></svg></a>
+<p>Mi primer programa decía «Hola mundo» y no hacía nada más. <a class="nota" href="/ficha.html" aria-label="Leer más sobre el boleto">Leer más</a></p>
+<p><a class="nota" href="https://www.instagram.com/un.herbario.inventado/">Instagram</a></p>
+<nav class="cerrado" aria-label="Menú"><a href="/ficha.html">Fichas</a> <a href="/ficha.html#b">Boletos</a> <a href="/ficha.html#t">Tanas</a></nav>
+<div class="rueda" aria-hidden="true"></div><div class="franja" aria-hidden="true"></div>
+<div class="puntos"><a href="#1" aria-label="Lámina 1"></a><a href="#2" aria-label="Lámina 2"></a><a href="#3" aria-label="Lámina 3"></a></div>
+<div class="baja"></div><img src="foto.svg" loading="lazy" alt="Otra seta" width="200" height="150">
+</main>
+<div class="cookies" role="region" aria-label="Cookies">Usamos cookies técnicas y, si quieres, otras para saber qué páginas se leen. <button>Aceptar</button> <button>Rechazar</button></div>
+<script>console.error('Aviso de un programa de terceros');</script>
+</body>
+</html>

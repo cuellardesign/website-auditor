@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurante La Prueba, cocina castellana en Cuéllar</title>
+<meta name="description" content="Asados en horno de leña y cocina castellana de temporada en el centro de Cuéllar. Reserva tu mesa por teléfono o WhatsApp.">
+<link rel="canonical" href="http://127.0.0.1/">
+<link rel="icon" href="data:,">
+<meta property="og:title" content="Restaurante La Prueba">
+<meta property="og:description" content="Asados en horno de leña en el centro de Cuéllar.">
+<meta property="og:image" content="http://127.0.0.1/portada.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Restaurante La Prueba","telephone":"+34921140000","address":{"@type":"PostalAddress","streetAddress":"Calle Mayor 12","postalCode":"40200","addressLocality":"Cuéllar"},"openingHours":"Tu-Su 13:00-23:30"}</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 Georgia, serif; color: #1f1a17; background: #fffdf8; }
+  header, main, footer { max-width: 1000px; margin: 0 auto; padding: 16px 20px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; }
+  nav a { display: inline-block; padding: 12px 14px; color: #1f1a17; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 20px 0 10px; }
+  h2 { font-size: 27px; margin: 40px 0 10px; }
+  h3 { font-size: 20px; margin: 20px 0 6px; }
+  p { max-width: 62ch; }
+  .boton { display: inline-block; padding: 14px 22px; background: #7a2315; color: #fff; border-radius: 6px; text-decoration: none; font-weight: bold; }
+  label { display: block; margin-top: 12px; }
+  input, textarea { display: block; width: 100%; max-width: 420px; padding: 12px; font: inherit; }
+  nav a:hover, footer a:hover { color: #7a2315; }
+  .boton:hover { background: #5c180d; }
+  .sala { display: block; width: 100%; height: auto; margin-top: 24px; border-radius: 6px; }
+  footer a { display: inline-block; padding: 12px 8px; color: #1f1a17; }
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Principal">
+    <a href="./">Inicio</a>
+    <a href="#carta">Carta</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+<main>
+  <h1>Asados en horno de leña en el centro de Cuéllar</h1>
+  <p>Cocina castellana de temporada, hecha despacio y servida sin prisas. Abrimos de martes a domingo.</p>
+  <p><a class="boton" href="tel:+34921140000">Llamar para reservar</a> <a class="boton" href="https://wa.me/34600000000">Escribir por WhatsApp</a></p>
+
+  <img class="sala" src="sala.svg" width="1000" height="420" alt="El comedor, con el horno de leña al fondo">
+
+  <h2 id="carta">Nuestra carta</h2>
+  <h3>Para empezar</h3>
+  <p>Sopa castellana con huevo y jamón, 8 €. Morcilla de la tierra con pimientos asados, 9 €. Ensalada de escabechados caseros con perdiz y verduras de la huerta, 12 €. Todos los entrantes se preparan al momento con producto de proveedores de la comarca, y cambian con la temporada para aprovechar lo mejor de cada mes del año.</p>
+  <h3>Del horno</h3>
+  <p>Cuarto de lechazo asado para dos personas, 48 €. Cochinillo asado, ración, 24 €. Los asados se hacen por encargo en horno de leña de encina y necesitan dos horas, así que te recomendamos reservarlos al llamar. Los acompañamos de ensalada de la casa y pan de hogaza recién hecho en el obrador del pueblo.</p>
+
+  <h2>Opiniones de clientes</h2>
+  <p>«El mejor lechazo que hemos probado en años, y un trato de diez.» Marta, de Valladolid.</p>
+  <p>«Volveremos seguro. La sopa castellana, como la de casa.» Julián, de Madrid.</p>
+
+  <h2>Dónde estamos</h2>
+  <p>Calle Mayor 12, 40200 Cuéllar (Segovia). <a href="https://www.google.com/maps?q=Calle+Mayor+12+Cuellar">Cómo llegar</a></p>
+  <p><a class="boton" href="tel:+34%20921%2014%2000%2000">Reservas</a> <a class="boton" href="tel:112">Emergencias</a></p>
+  <p>Horario: de martes a domingo, de 13:00 a 16:30 y de 20:30 a 23:30. Lunes cerrado.</p>
+
+  <h2>Escríbenos</h2>
+  <form action="#" method="post">
+    <label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text">
+    <label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email">
+    <label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="4"></textarea>
+    <p>Usamos tus datos solo para contestarte. <a href="privacidad.html">Política de privacidad</a>.</p>
+    <p><button class="boton" type="submit">Enviar mensaje</button></p>
+  </form>
+</main>
+<footer>
+  <p>© <span id="anio"></span> Restaurante La Prueba. <a href="aviso-legal.html">Aviso legal</a> <a href="privacidad.html">Política de privacidad</a> <a href="https://www.instagram.com/restaurantelaprueba">Instagram del restaurante</a></p>
+</footer>
+<script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+</body>
+</html>

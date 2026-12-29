@@ -1,0 +1,19 @@
+{
+  "name": "website-auditor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Audita una web de negocio, le pone nota comparándola con webs reales y prepara el informe.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node servidor.mjs",
+    "auditar": "node auditar.mjs",
+    "test": "node --test tests/nucleo.test.mjs tests/servidor.test.mjs tests/webs.test.mjs"
+  },
+  "dependencies": {
+    "axe-core": "4.14.0",
+    "lighthouse": "12.8.2",
+    "playwright-core": "1.65.0"
+  }
+}
